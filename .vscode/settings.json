@@ -1,0 +1,36 @@
+{
+	"editor.quickSuggestions": {
+		"strings": "on"
+	},
+	"files.exclude": {
+		"**/.direnv/**": true,
+		"**/*.tsbuildinfo": true
+	},
+	"search.exclude": {
+		"**/*.lock": true,
+		"**/*-lock.*": true,
+		"**/*.tsbuildinfo": true,
+		"**/node_modules": true,
+		"**/dist": true,
+		"**/.git": true
+	},
+	"files.readonlyInclude": {
+		"**/generated/**": true,
+		"**/*.lock": true,
+		"**/*-lock.*": true
+	},
+	"files.watcherExclude": {
+		"**/node_modules/**": true,
+		"**/dist/**": true,
+		"**/.git/objects/**": true,
+		"**/.git/subtree-cache/**": true
+	},
+	"files.associations": {
+		"*.css": "tailwindcss"
+	},
+	"[astro]": {
+		"editor.defaultFormatter": "esbenp.prettier-vscode"
+	},
+	"npm.packageManager": "pnpm",
+	"typescript.tsdk": "node_modules/typescript/lib"
+}
