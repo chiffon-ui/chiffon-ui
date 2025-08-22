@@ -28,6 +28,7 @@
 
             # Development utilities
             pkgs.git
+            pkgs.git-filter-repo
           ];
         };
       }
